@@ -1,0 +1,81 @@
+% Пакеты и настройки
+
+% Поддержка кириллицы
+\usepackage[utf8]{inputenc}
+\usepackage{cmap}
+\usepackage[T2A]{fontenc}
+\usepackage[english,russian]{babel}
+\usepackage{mathptmx}
+\renewcommand{\rmdefault}{cmr}
+\setlength{\emergencystretch}{2em}
+
+\usepackage{amsmath,amsfonts,amssymb} % Математические символы
+\usepackage{graphicx}          % Для вставки изображений
+\usepackage{geometry}          % Настройка полей
+\usepackage{float}             % Фиксация местоположения таблиц и рисунков
+\usepackage{hyperref}          % Ссылки
+\usepackage{titlesec}          % Для оформления заголовков разделов
+\usepackage{xcolor}			  % Цвета
+
+% Отключаем добавление библиографии и содержания в оглавление
+\usepackage[notbib,nottoc]{tocbibind}
+
+\usepackage{setspace} % Для междустрочных интервалов
+\onehalfspacing % Полуторный интервал
+
+
+
+% Настройка полей
+\geometry{left=30mm, right=15mm, top=20mm, bottom=20mm}
+
+% Настройка стиля заголовков
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\usepackage{caption} % Для настройки подписей
+\captionsetup[figure]{justification=centering} % Центрирование подписей к рисункам
+% Изменяем текст "Рис." на "Рисунок"
+\addto\captionsrussian{\renewcommand{\figurename}{Рисунок}}
+% Настраиваем разделитель с ":" на " -"
+\captionsetup[figure]{labelsep=endash} % Используем длинное тире для разделителя
+
+% Настройка внешнего вида подписей таблиц
+\captionsetup[table]{justification=centering, labelsep=endash} % Центрируем и используем тире вместо двоеточия
+
+\usepackage{rotating}
+\usepackage{pdflscape} % Альбомная ориентация для широких таблиц
+\usepackage{lastpage} % Для определения общего числа страниц в реферате
+
+\usepackage{siunitx} % Пакет для выравнивания таблицы
+
+\usepackage{pdfpages}
+
+\usepackage{enumitem}
+
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+
+\captionsetup{font=singlespacing}
+\captionsetup[figure]{labelfont=normalfont,format=plain,justification=centering}
+\titlespacing*{\section}{1.25cm}{3ex}{2ex}
+\titlespacing*{\subsection}{1.25cm}{2.5ex}{1.5ex}
+\titlespacing*{\subsubsection}{1.25cm}{2ex}{1ex}
+\newcommand{\termline}{\par\nobreak\noindent\hspace*{2.35cm}}
+\newcommand{\nextparagraph}{\par\noindent\hspace*{1.25cm}}
+
+\usepackage{icomma} % Корректный десятичный разделитель в формулах (без пробела после запятой)
+
+% Формат нумерованных перечислений по ГОСТ 7.32-2017: "1)", "2)" и далее
+\renewcommand{\labelenumi}{\theenumi)}
+
+% Формат номеров в списке источников: "1." вместо "[1]" (в тексте ссылки остаются в квадратных скобках)
+\makeatletter
+\renewcommand{\l@section}{\@dottedtocline{1}{0pt}{1.6em}}
+\renewcommand{\l@subsection}{\@dottedtocline{2}{1.6em}{2.4em}}
+\renewcommand{\l@subsubsection}{\@dottedtocline{3}{4em}{3.1em}}
+\renewcommand{\@biblabel}[1]{#1.}
+\makeatother
+
+\predisplaypenalty=10000
+\postdisplaypenalty=10000
